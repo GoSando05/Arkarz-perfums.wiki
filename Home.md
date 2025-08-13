@@ -30,4 +30,55 @@ The limitations will be that we only carry Arabic perfumes, meaning that if some
 [5] CSS - https://developer.mozilla.org/en-US/docs/Web/CSS
 
 # 3. Specific requirements
+## 3.1 External interfaces
 Databases as sql for example to store user information and passwords so they can log in and save their data and use a recommendation system based on what they're most interested in.
+## 3.2 Functions
+- FR-01 | Allow users to register with email and password. | User can create an account; data stored in DB; confirmation email sent.
+- FR-02 | Allow registered users to log in securely. | Valid credentials grant access; invalid ones show error; session/JWT issued.
+- FR-03 | Display product catalog with pagination. | Products load in pages; navigation works; total count shown.
+- FR-04 | Filter products by category, concentration, and fragrance family. | Filters return relevant products; multiple filters can be combined.
+- FR-05 | Search products by name or description (autocomplete optional). | Search returns correct matches; handles partial terms.
+- FR-06 | Show detailed product page with images and attributes. | Page loads with product name, description, price, stock, and images.
+- FR-07 | Add product to shopping cart and update quantities. | Cart reflects added items and updated totals; persists during session.
+- FR-08 | Checkout flow with shipping form and order summary. | User enters details, reviews summary, submits order successfully.
+- FR-09 | Admin panel: CRUD products (name, price, stock, images). | Admin can create, edit, delete, and view products from dashboard.
+- FR-10 | Admin panel: view and update orders’ status. | Orders list visible; status changes persist in DB and reflect for customer.
+- FR-11 | Promotions page and discount application. | Discounts applied correctly at checkout; shown in order summary.
+- FR-12 | Registered users can post product reviews and ratings. | Review stored; average rating recalculated; visible on product page.
+## 3.3 Usability requirements
+- US-01 | Home and product pages must load in under 2 seconds under normal demo conditions. | Page load time measured with standard tools (e.g., Lighthouse) is ≤ 2s on average test hardware/network.
+- US-02 | All forms must have inline validation and clear error messages. | User sees descriptive error messages for invalid inputs; cannot submit until corrected.
+- US-03 | Navigation must be consistent across the site, with breadcrumbs on product detail pages. | Navigation menus appear in the same position/style on all pages; breadcrumbs show correct hierarchy.
+- US-04 | The UI must be fully responsive for mobile, tablet, and desktop. | Layout adapts without horizontal scroll; all functions usable on each device type.
+- US-05 | Basic accessibility must be ensured through proper ARIA labels and sufficient contrast ratios. | WCAG 2.1 AA contrast checks passed; key elements have ARIA attributes; keyboard navigation works.
+## 3.4 Performance requirements
+- PF-01 | Home page and main catalog pages must load within 2 seconds under normal demo conditions. | Measured load time ≤ 2s on mid-range hardware with 10 Mbps connection.
+- PF-02 | API endpoints must respond within 500 ms for 90% of requests under nominal load. | Response time logs confirm ≤ 500 ms for 90th percentile requests.
+- PF-03 | The system must support at least 20 concurrent users during the demo without errors or significant slowdown. | Load test with 20 simulated concurrent sessions completes without HTTP errors or timeouts.
+- PF-04 | Product searches must return results in under 1 second for typical catalog size (~200 products). | Search queries execute within 1s in staging environment.
+- PF-05 | Daily database backups must complete in under 5 minutes and be restorable within 10 minutes. | Backup and restore test meets time limits in a controlled environment.
+## 3.5 Logical database requirements
+
+- DB-01 | Support one-to-many relationships between categories and products. | Each product belongs to exactly one category; each category may have multiple products.
+- DB-02 | Store a historical record of product prices. | Changes to product price are logged with timestamp; history retrievable via query.
+- DB-03 | Create indexes on search-relevant fields (e.g., product name, SKU). | Database indexes exist; search queries on indexed fields return results faster than on non-indexed fields.
+- DB-04 | Ensure ACID-compliant transactions when creating orders and decrementing stock. | Order creation and stock updates occur in a single transaction; either both succeed or both fail.
+- DB-05 | Perform daily backups of the database. | Automated backup script runs daily; backup files can be restored without data loss in test scenario.
+## 3.6 Design constraints
+Technology stack — The backend must be implemented using either Django (Python) or Express (Node.js), and the frontend must use a modern JavaScript framework such as React or Vue.js. This ensures alignment with team skills and course requirements.
+
+Database — The system must use MySQL as the relational database management system. This is a requirement for compatibility with the project guidelines and to allow consistent deployment and testing.
+
+Application type — The product must be a responsive web application accessible through modern browsers (Chrome, Firefox, Edge, Safari) on desktop and mobile devices. Native mobile applications are out of scope.
+
+Security standards — All communications must be encrypted using HTTPS (TLS 1.2 or higher). User passwords must be stored securely using a strong hashing algorithm (e.g., bcrypt) with appropriate salting.
+
+Payment integration — Only sandbox or simulated payment gateways are allowed for demonstration purposes. No live financial transactions will be processed.
+
+Hosting — The system must be deployable to a cloud-based hosting environment (e.g., Railway, Render, Vercel) compatible with the chosen stack, without reliance on specialized hardware.
+
+Language and localization — The default interface language will be English, with optional support for Arabic. All documentation must be provided in English to meet academic submission requirements.
+
+Version control — All source code and documentation must be maintained in a GitHub repository with proper commit history, branches, and tags.
+
+Documentation — The SRS, database schema, deployment instructions, and demonstration video must be delivered alongside the working application as per the project guidelines.
