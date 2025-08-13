@@ -34,17 +34,16 @@ The limitations will be that we only carry Arabic perfumes, meaning that if some
 Databases as sql for example to store user information and passwords so they can log in and save their data and use a recommendation system based on what they're most interested in.
 ## 3.2 Functions
 - FR-01 | Allow users to register with email and password. | User can create an account; data stored in DB; confirmation email sent.
-- FR-02 | Allow registered users to log in securely. | Valid credentials grant access; invalid ones show error; session/JWT issued.
-- FR-03 | Display product catalog with pagination. | Products load in pages; navigation works; total count shown.
-- FR-04 | Filter products by category, concentration, and fragrance family. | Filters return relevant products; multiple filters can be combined.
-- FR-05 | Search products by name or description (autocomplete optional). | Search returns correct matches; handles partial terms.
-- FR-06 | Show detailed product page with images and attributes. | Page loads with product name, description, price, stock, and images.
-- FR-07 | Add product to shopping cart and update quantities. | Cart reflects added items and updated totals; persists during session.
-- FR-08 | Checkout flow with shipping form and order summary. | User enters details, reviews summary, submits order successfully.
-- FR-09 | Admin panel: CRUD products (name, price, stock, images). | Admin can create, edit, delete, and view products from dashboard.
-- FR-10 | Admin panel: view and update orders’ status. | Orders list visible; status changes persist in DB and reflect for customer.
-- FR-11 | Promotions page and discount application. | Discounts applied correctly at checkout; shown in order summary.
-- FR-12 | Registered users can post product reviews and ratings. | Review stored; average rating recalculated; visible on product page.
+- FR-02 | Display product catalog with pagination. | Products load in pages; navigation works; total count shown.
+- FR-03 | Filter products by category, concentration, and fragrance family. | Filters return relevant products; multiple filters can be combined.
+- FR-04 | Search products by name or description (autocomplete optional). | Search returns correct matches; handles partial terms.
+- FR-05 | Show detailed product page with images and attributes. | Page loads with product name, description, price, stock, and images.
+- FR-06 | Add product to shopping cart and update quantities. | Cart reflects added items and updated totals; persists during session.
+- FR-07 | Checkout flow with shipping form and order summary. | User enters details, reviews summary, submits order successfully.
+- FR-08 | Admin panel: CRUD products (name, price, stock, images). | Admin can create, edit, delete, and view products from dashboard.
+- FR-09 | Admin panel: view and update orders’ status. | Orders list visible; status changes persist in DB and reflect for customer.
+- FR-10 | Promotions page and discount application. | Discounts applied correctly at checkout; shown in order summary.
+- FR-11 | Registered users can post product reviews and ratings. | Review stored; average rating recalculated; visible on product page.
 ## 3.3 Usability requirements
 - US-01 | Home and product pages must load in under 2 seconds under normal demo conditions. | Page load time measured with standard tools (e.g., Lighthouse) is ≤ 2s on average test hardware/network.
 - US-02 | All forms must have inline validation and clear error messages. | User sees descriptive error messages for invalid inputs; cannot submit until corrected.
