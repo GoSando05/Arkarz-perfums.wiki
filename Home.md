@@ -1,6 +1,9 @@
+
+![Arkarz logo](https://github.com/user-attachments/assets/6a6b9dd4-8ffc-4bc3-92d5-62c4a4b4bda0)
+
 # 1. Introduction
 ## 1.1 Purpose
-The purpose of Arkarz-Perfums is to provide a user-friendly online platform that makes authentic Arabian perfumes widely accessible and easy to purchase. The site focuses on affordable, high-quality fragrances that are crafted and presented as gender-neutral.
+The purpose of Arkarz-Perfums is to provide a user-friendly online platform that makes authentic Arabian perfumes widely accessible and easy to purchase. The site focuses on affordable, high-quality fragrances which seeks to ensure that the user does not have to worry about which one to choose, since it is a niche perfumery.
 ## 1.2 Scope
 Arkarz-Perfums covers the development and delivery of a responsive e-commerce web application for selling authentic Arabian perfumes. The primary objective is to provide a streamlined shopping experience that emphasizes gender-neutral fragrances, clear product information (notes, concentration, origin), and affordable pricing.
 ## 1.3 Product perspective
