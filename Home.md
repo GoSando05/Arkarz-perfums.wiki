@@ -89,10 +89,11 @@ Documentation — The SRS, database schema, deployment instructions, and demonst
 <img width="451" height="581" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/694e5060-b9d3-427a-8946-d56983587854" />
 
 # Component Diagram
-<img width="571" height="871" alt="ComponentDiagram drawio" src="https://github.com/user-attachments/assets/d473089d-5a82-460d-bd88-e44bcea3e2b7" />
+<img width="956" height="591" alt="ComponentDiagram drawio (1)" src="https://github.com/user-attachments/assets/9d6cc0b4-aa9f-457a-837c-4d2025dc873f" />
 
 ### Referencia
 https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-componentes/
+https://www.uml-diagrams.org/examples/online-shopping-uml-component-diagram-example.html
 
 # Relational Database
 <img width="406" height="271" alt="RelationalDatabaseModel drawio" src="https://github.com/user-attachments/assets/18a3b436-723f-4632-b5dd-452f11a23c10" />
