@@ -93,5 +93,5 @@ Documentation — The SRS, database schema, deployment instructions, and demonst
 # Component Diagram
 <img width="571" height="871" alt="ComponentDiagram drawio" src="https://github.com/user-attachments/assets/d473089d-5a82-460d-bd88-e44bcea3e2b7" />
 
-# Relational Database Sch
+# Relational Database
 <img width="406" height="271" alt="RelationalDatabaseModel drawio" src="https://github.com/user-attachments/assets/18a3b436-723f-4632-b5dd-452f11a23c10" />
