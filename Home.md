@@ -87,11 +87,12 @@ Documentation — The SRS, database schema, deployment instructions, and demonst
 
 # Deployment Diagram
 <img width="451" height="581" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/694e5060-b9d3-427a-8946-d56983587854" />
-### Referencia
-https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-componentes/
 
 # Component Diagram
 <img width="571" height="871" alt="ComponentDiagram drawio" src="https://github.com/user-attachments/assets/d473089d-5a82-460d-bd88-e44bcea3e2b7" />
+
+### Referencia
+https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-componentes/
 
 # Relational Database
 <img width="406" height="271" alt="RelationalDatabaseModel drawio" src="https://github.com/user-attachments/assets/18a3b436-723f-4632-b5dd-452f11a23c10" />
