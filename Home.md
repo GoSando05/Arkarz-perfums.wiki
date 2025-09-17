@@ -96,4 +96,5 @@ https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-componentes/
 https://www.uml-diagrams.org/examples/online-shopping-uml-component-diagram-example.html
 
 # Relational Database
-<img width="406" height="271" alt="RelationalDatabaseModel drawio" src="https://github.com/user-attachments/assets/18a3b436-723f-4632-b5dd-452f11a23c10" />
+<img width="531" height="181" alt="RelationalDataBase" src="https://github.com/user-attachments/assets/afb87df5-83a4-421a-83bd-e6309412b044" />
+
