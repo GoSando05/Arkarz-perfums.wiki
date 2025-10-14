@@ -86,7 +86,7 @@ Version control — All source code and documentation must be maintained in a Gi
 Documentation — The SRS, database schema, deployment instructions, and demonstration video must be delivered alongside the working application as per the project guidelines.
 
 # Deployment Diagram
-<img width="451" height="581" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/694e5060-b9d3-427a-8946-d56983587854" />
+<img width="1534" height="1145" alt="DiagramaDeDespliegue drawio" src="https://github.com/user-attachments/assets/29700051-118a-4efa-a748-77d3c4d9956f" />
 
 # Component Diagram
 <img width="956" height="591" alt="ComponentDiagram drawio (1)" src="https://github.com/user-attachments/assets/9d6cc0b4-aa9f-457a-837c-4d2025dc873f" />
