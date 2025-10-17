@@ -89,11 +89,11 @@ Documentation — The SRS, database schema, deployment instructions, and demonst
 <img width="1534" height="1145" alt="DiagramaDeDespliegue drawio" src="https://github.com/user-attachments/assets/29700051-118a-4efa-a748-77d3c4d9956f" />
 
 # Component Diagram
-<img width="956" height="591" alt="ComponentDiagram drawio (1)" src="https://github.com/user-attachments/assets/9d6cc0b4-aa9f-457a-837c-4d2025dc873f" />
+<img width="870" height="412" alt="Diagrama_de_Componentes drawio" src="https://github.com/user-attachments/assets/30c458e7-a374-456e-a1ee-5dc1a4608191" />
 
 ### Referencia
-https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-componentes/
-https://www.uml-diagrams.org/examples/online-shopping-uml-component-diagram-example.html
+[https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-componentes/
+https://www.uml-diagrams.org/examples/online-shopping-uml-component-diagram-example.html](https://cdn-us-06.visual-paradigm.com/node/on/w/hfjeidkt/rest/diagrams/shares/diagram/b180fd1d-0f6f-4e13-bcb8-ae664a031419/preview?p=1)
 
 # Relational Database
 <img width="531" height="181" alt="RelationalDataBase" src="https://github.com/user-attachments/assets/afb87df5-83a4-421a-83bd-e6309412b044" />
