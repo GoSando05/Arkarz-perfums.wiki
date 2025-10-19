@@ -96,5 +96,8 @@ Documentation — The SRS, database schema, deployment instructions, and demonst
 https://www.uml-diagrams.org/examples/online-shopping-uml-component-diagram-example.html](https://cdn-us-06.visual-paradigm.com/node/on/w/hfjeidkt/rest/diagrams/shares/diagram/b180fd1d-0f6f-4e13-bcb8-ae664a031419/preview?p=1)
 
 # Relational Database
-<img width="531" height="181" alt="RelationalDataBase" src="https://github.com/user-attachments/assets/afb87df5-83a4-421a-83bd-e6309412b044" />
+<img width="628" height="471" alt="RelationalDataBase (1)" src="https://github.com/user-attachments/assets/1d8dd85c-b3ec-4d02-b63c-6b39e259fea0" />
+
+# Video
+
 
