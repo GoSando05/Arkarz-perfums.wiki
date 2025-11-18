@@ -86,17 +86,17 @@ Version control — All source code and documentation must be maintained in a Gi
 Documentation — The SRS, database schema, deployment instructions, and demonstration video must be delivered alongside the working application as per the project guidelines.
 
 # Deployment Diagram
-<img width="1534" height="1145" alt="DiagramaDeDespliegue drawio" src="https://github.com/user-attachments/assets/29700051-118a-4efa-a748-77d3c4d9956f" />
+<img width="1534" height="1144" alt="DiagramaDeDespliegue drawio" src="https://github.com/user-attachments/assets/c753b819-d1ed-4459-9523-16c3be04d8b8" />
 
 # Component Diagram
-<img width="870" height="412" alt="Diagrama_de_Componentes drawio" src="https://github.com/user-attachments/assets/30c458e7-a374-456e-a1ee-5dc1a4608191" />
+<img width="931" height="831" alt="Diagrama_de_Componentes drawio" src="https://github.com/user-attachments/assets/734c2e75-917f-45ef-bd19-1af8757ff400" />
 
 ### Referencia
 [https://creately.com/blog/es/diagramas/tutorial-de-diagrama-de-componentes/
 https://www.uml-diagrams.org/examples/online-shopping-uml-component-diagram-example.html](https://cdn-us-06.visual-paradigm.com/node/on/w/hfjeidkt/rest/diagrams/shares/diagram/b180fd1d-0f6f-4e13-bcb8-ae664a031419/preview?p=1)
 
 # Relational Database
-<img width="628" height="471" alt="RelationalDataBase (1)" src="https://github.com/user-attachments/assets/1d8dd85c-b3ec-4d02-b63c-6b39e259fea0" />
+<img width="859" height="551" alt="RelationalDataBase (1)" src="https://github.com/user-attachments/assets/85d1faed-75fb-4a5b-9464-a7fd0bc1cbaa" />
 
 # Video
 https://youtu.be/PrHMfg7Xp7E?si=HyiTeZITze-NsEs9
